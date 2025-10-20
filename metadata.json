@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of AI Photo Cg_Stas",
+  "description": "An application that seamlessly integrates a user's face into any target image. It automatically extracts a descriptive prompt from the target scene and uses the Gemini API to blend the face realistically, adjusting lighting and style for a high-quality composite image.",
+  "requestFramePermissions": []
+}
